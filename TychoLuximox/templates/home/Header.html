@@ -1,0 +1,100 @@
+{% load static %}
+
+
+<link rel="stylesheet" type="text/css" href='{% static 'static/css/home/Header.css'%}'>
+<header>
+   <nav class="menu">
+          <input type="checkbox" href="#" class="menu-open" name="menu-open" id="menu-open"/>
+          <label class="menu-open-button" for="menu-open">
+            <span class="hamburger hamburger-1"></span>
+            <span class="hamburger hamburger-2"></span>
+            <span class="hamburger hamburger-3"></span>
+          </label>
+
+          <a href="#comics" class="menu-item" title="Comics |کمیک ها"> <i class="fa fa-bar-chart"></i> </a>
+          <a href="#minigames" class="menu-item" title="Minigames |مینی گیم ها"> <i class="fa fa-plus"></i> </a>
+          <a href="#" class="menu-item" title="sign up | ایجاد حساب"> <i class="fa fa-heart" > </i> </a>
+          <a href="#links" class="menu-item" title="Links | لینک ها"> <i class="fa fa-envelope"></i> </a>
+    </nav>
+
+    <div class="slide">
+        {% for i in 'pic' %}
+            <img class="slider" src='{{ i }}'>
+        {% endfor %}
+    </div>
+
+    <div>
+        <div style="margin-top:100px">
+            <div id='book' >
+                <div id='top' style="z-index: 1">
+                    <div style="z-index:2;display: flex;">
+                        <img src='{% static 'static/img/MAN.png' %}' id="MAN">
+                    </div>
+                </div>
+                <div class='front'></div>
+                <div id='right'>
+                </div>
+                <div id='bottom'>
+                    <h1 id="ti">HOUSE OF ORGINAL COMICS AND ANIMATIONS</h1>
+                </div>
+                <div id='shadow'></div>
+                <div id='bookmark'>
+                    <div>
+                        <div>
+                            <div>
+                                <div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id='bookmark-shadow'></div>
+            </div>
+            <div class='flip'>
+                <div class="front">
+                    <div>
+                        <div>
+                            <div>
+                                <div>
+                                    <div>
+                                        <div>
+                                            <div>
+                                                <div>
+                                                    <div>
+                                                        <div></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id='back'>
+                    <div>
+                        <div>
+                            <div>
+                                <div>
+                                    <div>
+                                        <div>
+                                            <div>
+                                                <div>
+                                                    <div>
+                                                        <div></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</header>
+

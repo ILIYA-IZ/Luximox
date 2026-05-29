@@ -1,0 +1,44 @@
+<link rel="stylesheet" href="{% load static %}{% static 'static/css/game/BattleRattle.css' %}">
+
+
+<body>
+    <div id="player2">
+        <div class="cardboard">
+            {% for i in '01234' %}
+                {% for j in '01234' %}
+                    <div class="tile" id="{{ i }}{{ j }}-2" onclick="selecting(id)"></div>
+                {% endfor %}
+            {% endfor %}
+        <h1 id="statue"> find enemies boards مهره های دشمن رو پیدا کن</h1>
+        </div>
+    </div>
+
+    <div id="player1">
+
+        <div class="cardboard">
+            {% for i in '01234' %}
+                {% for j in '01234' %}
+                    <div class="tile" id="{{ i }}{{ j }}" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+                {% endfor %}
+            {% endfor %}
+        </div>
+    </div>
+
+    <div id="Deck">
+        <div id="unit">
+            <div id="king" class="troop" draggable="true" ondragstart="drag(event)" onclick="Ichooseyou(id)">♕</div>
+
+            <div id="w1" class="troop wt" draggable="true" ondragstart="drag(event)" onclick="Ichooseyou(id)">♡</div>
+            <div id="w2" class="troop wt" draggable="true" ondragstart="drag(event)" onclick="Ichooseyou(id)">❄</div>
+            <div id="w3" class="troop wt" draggable="true" ondragstart="drag(event)" onclick="Ichooseyou(id)">💣  </div>
+
+            <div id="b1" class="troop bt" draggable="true" ondragstart="drag(event)" onclick="Ichooseyou(id)">?</div>
+            <div id="b2" class="troop bt" draggable="true" ondragstart="drag(event)" onclick="Ichooseyou(id)">?</div>
+            <div id="b3" class="troop bt" draggable="true" ondragstart="drag(event)" onclick="Ichooseyou(id)">?</div>
+
+        </div>
+        <div onclick="start()" id="startbutton">start|شروع</div>
+    </div>
+
+    <script src="{% static 'static/js/minigames/battlerattle.js' %}"></script>
+</body>

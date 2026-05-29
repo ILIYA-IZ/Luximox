@@ -1,0 +1,136 @@
+footer{
+    box-shadow:  0 0 20px 0 black inset;
+    width : 100%;
+    height: 100%;
+    background: gray;
+    display: flex;
+}
+/*---------*/
+#chain{
+    z-index: 3;
+    width: 10%;
+    margin: 0 auto 0 auto ;
+    height: 50%;
+    display: block;
+    animation: swing 5s infinite;
+}
+.ring1{
+    background: linear-gradient(45deg,yellow,red,blue);
+    height: 80px;
+    width:  80px;
+    border-radius: 50%;
+    box-shadow: #000000 0 0 20px 0 ;
+    display: flex;
+    margin-top: -50%;
+}
+.inner{
+    margin: auto;
+    background: #636363;
+    height: 50%;
+    width: 50%;
+    border-radius: 50%;
+    box-shadow: #000000 0 0 20px 0 inset ;
+}
+.ring2{
+    transform: translateY(-50%) translateX(50%) ;
+    background: linear-gradient(45deg,yellow,red,blue);
+    height: 80px;
+    width: 40px;
+    border-radius: 50%;
+    box-shadow: #161616 0 0 20px 0 ;
+    display: flex;
+}
+/*---------------*/
+.eyelash{
+    z-index: 2;
+    transform: translateY(-20%) translateX(90%) ;
+    position: relative;
+    background: linear-gradient(45deg,yellow,red,blue);
+    width: 20%;
+    height: 150px;
+    border-radius: 100px;
+    box-shadow: #000000 0 0 20px 0 ;
+}
+.eye{
+    z-index: 2;
+    transform: translateX(-45%) translateY(20%);
+    box-shadow: 0 0 20px 0 black;
+    border-radius: 50%;
+    width : 350px;
+    height: 150px;
+    background: linear-gradient(45deg,yellow,red,blue);
+    display: flex;
+
+
+}
+.innerball{
+    z-index: 2;
+    animation: blink2 6s infinite;
+    display: flex;
+    margin: auto;
+    width: 90%;
+    height: 80%;
+    background: #D8D1C3;
+    border-radius: 80%;
+    box-shadow: 0 0 5px 0 #FCF6EA;
+}
+.eyeball {
+    z-index: 2;
+    position: relative;
+    width: 100%;
+    height:100%;
+    box-shadow: 0 0 20px 0 #FCF6EA;
+    background: black;
+    margin: auto;
+    border-radius: 80%;
+    animation: blink 6s infinite;
+    display: inline-block;
+    overflow: hidden;
+}
+.ball{
+    z-index: 2;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    margin: auto;
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(45deg,yellow,red,blue);
+    box-shadow: inset 0 0 20px 0 #FCF6EA;
+    border-radius: 50%;
+    opacity: 0.8;
+    display: flex;
+
+}
+.h {text-shadow: 0 0 250px black;color: #D8D1C3;
+    transform: translateY(-100%);
+}
+.pupil{
+    z-index: 2;
+    position: absolute;
+    width: 10px;
+    height: 100px;
+    background: black;
+    box-shadow: 0 0 20px 0 #FCF6EA;
+    border-radius: 50%;
+    margin: auto;
+}
+/*--------------*/
+@keyframes swing {
+    0%  {transform: rotateZ(-10deg); }
+    50% {transform: rotateZ(10deg) ; }
+    100%{transform: rotateZ(-10deg); }
+}
+@keyframes blink2 {
+    51%{height:80%;opacity: 1}
+    53%{height:1%;opacity: 0.5;}
+    54%{height:1%;opacity: 1}
+    56%{height:80%;opacity: 1}
+
+}
+@keyframes blink {
+    48%{width:100%}
+    50%{width:1%}
+    53%{width:1%}
+    55%{width:1%}
+
+}

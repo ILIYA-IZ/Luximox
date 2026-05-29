@@ -1,0 +1,94 @@
+body{
+    margin: 0;
+    height: 100vh;
+    overflow-x: hidden;
+    width: 100%;
+    overflow: hidden;
+}
+h1{display: block;float: none;color: white;font-size: 2vh;text-shadow: black 0 0 20px}
+#player1,#player2,#Deck{
+    width: 100%;
+    height: 50%;
+    display: flex;
+}
+#player2{background: #ff0021}
+#player1{background: #008dff}
+#Deck{background: #008dff;display: none}
+.cardboard{
+    float: left;
+    background: #565656;
+    box-shadow: 0 0  20px 0 black ;
+    border: #565656 10px solid ;
+    border-radius: 10%;
+    margin: auto;
+    position: relative;
+    width: 40vh;
+    height:40vh;
+}
+
+.tile{
+    box-shadow: 0 0  5px 0 black inset;
+    background: #a6a6a6;
+    /*margin-left: 1.5%;*/
+    /*margin-top: 1.5%;*/
+    float: left;
+    width: 19%;
+    height: 19%;
+    font-size: 15vh;
+    border-radius: 10%;
+    border: black 1px solid ;
+}
+.tile:hover{background: #dbd7da;}
+/*----deck*/
+#unit{
+    margin-left: 25%;
+    float: left;
+    width:50% ;
+    height: 50%;
+    border-radius: 100px;
+    box-shadow: 0 0 20px 0 black;
+    background: linear-gradient(40deg,#d8b600,#a19136);
+}
+#startbutton{
+    margin-top: -1%;
+    margin-left: 40%;
+    float: left;
+    width:20% ;
+    height: 15%;
+    font-size: 5vh;
+    text-align: center;
+    text-shadow: 0 0 10px black;
+    box-shadow: 0 0 30px 0 black;
+    background: linear-gradient(65deg, #626262, #b1b1b1);
+    border-radius: 200px;
+}
+#startbutton:hover{
+    margin-top: -2%;
+    margin-left: 39%;
+    width: 22%;
+    height: 17%;
+}
+.troop{
+    width: 6vh;
+    height: 6vh;
+    box-shadow: black 0 0 10px 0;
+    float: left;
+    text-align: center;
+    font-size: 5vh;
+    border-radius: 50px;
+    margin-left: 5%;
+    margin-top: 2%;
+}
+
+
+.wt{border: white 2px solid}
+.bt{border: black 2px solid}
+
+
+#king{background: #d405d5;border: #ffdb00 2px solid}
+#w1{background: #00ce00}
+#w2{background: #008dff}
+#w3{background: #ff0021}
+#b1{}
+#b2{}
+#b3{background: #d18c52;}

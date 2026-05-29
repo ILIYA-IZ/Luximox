@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <link href="{% static 'static/css/home/main.css' %}" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    {% include 'home/Header.html'%}
+    {% block header %}
+    {% endblock %}
+
+    {% include page%}
+    {% block main %}
+    {% endblock %}
+
+    {% include 'home/Footer.html'%}
+    {% block footer %}
+    {% endblock %}
+
+{##}
+{#    {% include 'home/copyright.html'%}#}
+{#    {% block cp %}#}
+{#    {% endblock %}#}
+</body>
+</html>

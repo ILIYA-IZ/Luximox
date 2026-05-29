@@ -1,0 +1,65 @@
+<link rel="stylesheet" href="{% load static %}{% static 'static/css/home/Archive.css' %}">
+
+<style>
+
+
+</style>
+
+<main>
+    <div class="Icon" >
+        <div class="book">
+          <div class="inner">
+            <div class="left"></div>
+            <div class="middle"></div>
+            <div class="right"></div>
+          </div>
+          <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+          </ul>
+        </div>
+        <h2 id="comics">New book کتاب جدید</h2>
+        </div>
+    <div class="Abar">
+    soon
+        {% for  comics in new%}
+            <a class="card" href="comic/view/{{ comics.name }}">
+                <img href="{{ comics.cover }}">
+                <h1>NAME{{ comics.name }}</h1>
+                <p>{{ comics.pages }}Pages</p>
+                <p>score:{{ comics.score }}</p>
+            </a>
+        {% endfor %}
+    </div>
+
+    <div class="Icon" >
+        <div class="book"></div>
+        <h2 id="minigames"> minigame مینی گیم </h2>
+        </div>
+    <div class="Abar">
+        {% for  G in games%}
+            <a class="card" href="minigame/{{ G.name }}">
+                <img href="{{ G.cover }}">
+                <h1>{{ G.name }}</h1>
+                <p>{{ G.decription }}</p>
+            </a>
+        {% endfor %}
+    </div>
+
+</main>
